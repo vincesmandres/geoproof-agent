@@ -28,3 +28,4 @@ Under development.
 ## Network
 
 Solana Devnet
+Project initialized successfully.
