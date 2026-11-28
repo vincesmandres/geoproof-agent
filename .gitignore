@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+target/
+dist/
+.anchor/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Private keys
+*-keypair.json
+
+# Logs
+*.log
